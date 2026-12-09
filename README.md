@@ -1,4 +1,4 @@
-# 📢 CampusVoice.ai
+# 📢 PulseGrid
 
 > **The AI-Powered Grievance Intelligence System**  
 > Transforming scattered campus complaints into structured, actionable data.
@@ -13,7 +13,7 @@ CampusVoice is a production-ready, cross-platform intelligence portal designed t
 ## 🚀 Live Demo & Native App
 
 Experience the platform live on the web or download the fully native Android application:
-* **Web Platform:** [campus-voice-phi.vercel.app](https://campus-voice-phi.vercel.app)
+* **Web Platform:** [pulsegrid-umber.vercel.app](https://pulsegrid-umber.vercel.app/)
 * **Android APK:** Click the "Get the Android App" button directly on the web login screen to download the native application.
 
 ## ✨ Core Architecture
@@ -36,7 +36,7 @@ Experience the platform live on the web or download the fully native Android app
 
 CampusVoice is actively hosted in a production environment. Evaluators and users can interact with the live platform immediately without any local repository configuration.
 
-* **💻 Cloud Web Portal:** Access the fully responsive administrative and student dashboard directly at [campus-voice-phi.vercel.app](https://campus-voice-phi.vercel.app).
+* **💻 Cloud Web Portal:** Access the fully responsive administrative and student dashboard directly at [pulsegrid-umber.vercel.app](https://pulsegrid-umber.vercel.app/)
 * **📱 Native Android Application:** To evaluate the mobile-optimized native build, navigate to the web portal on any Android device and select **Get the Android App** from the authentication interface. The production APK is securely hosted and distributed via our Vercel edge network.
 
 ---
